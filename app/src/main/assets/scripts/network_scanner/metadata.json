@@ -1,0 +1,10 @@
+{
+    "id": "network_scanner",
+    "name": "Network Scanner",
+    "description": "Script pour scanner les réseaux WiFi disponibles",
+    "targetTypes": ["OPEN", "WEP", "WPA", "WPA2"],
+    "isAutoEnabled": true,
+    "isRaspberryOnly": true,
+    "createdAt": 1703123456790,
+    "updatedAt": 1703123456790
+}

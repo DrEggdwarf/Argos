@@ -1,0 +1,10 @@
+{
+    "id": "hello_world",
+    "name": "Hello World Script",
+    "description": "Script de test simple pour vérifier l'exécution Python",
+    "targetTypes": ["WPA", "WPA2"],
+    "isAutoEnabled": false,
+    "isRaspberryOnly": false,
+    "createdAt": 1703123456789,
+    "updatedAt": 1703123456789
+}
